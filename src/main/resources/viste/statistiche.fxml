@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.StatisticheController">
+   <children>
+      <ImageView fitHeight="665.0" fitWidth="850.0" pickOnBounds="true">
+         <image>
+            <Image url="@../immagini/addEditCollezione.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="149.0" layoutY="46.0" prefHeight="60.0" prefWidth="552.0" text="Statistiche">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="149.0" layoutY="103.0" prefHeight="25.0" prefWidth="552.0" text="Ecco la situazione attuale:">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="231.0" fitWidth="313.0" layoutX="87.0" layoutY="151.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/numero_brani.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="231.0" fitWidth="313.0" layoutX="450.0" layoutY="151.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/minuti_musica.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="231.0" fitWidth="313.0" layoutX="87.0" layoutY="392.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/numero_collezioni.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="231.0" fitWidth="313.0" layoutX="450.0" layoutY="392.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/numero_dischi.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="113.0" layoutY="166.0" prefHeight="83.0" prefWidth="255.0" text="NUMERO DELLE TRACCE DISTINTI DI UN CERTO AUTORE PRESENTI NELLE COLLEZIONI PUBBLICHE" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="musicista_numeroTracceBox" layoutX="102.0" layoutY="254.0" prefHeight="46.0" prefWidth="224.0" promptText="Seleziona il musicista" />
+      <Button fx:id="cercaNumeroTracceButton" layoutX="334.0" layoutY="252.0" mnemonicParsing="false" onAction="#cercaNumeroTracceAction" prefHeight="50.0" prefWidth="50.0" styleClass="button_style2">
+         <graphic>
+            <SVGPath content="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" fill="WHITE" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="numeroTracceLabel" alignment="CENTER" layoutX="113.0" layoutY="303.0" prefHeight="63.0" prefWidth="261.0" text="[Numero]" textFill="WHITE" visible="false">
+         <font>
+            <Font size="50.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="480.0" layoutY="174.0" prefHeight="69.0" prefWidth="255.0" text="MINUTI TOTALI DI MUSICA DI UN CERTO AUTORE NELLE COLLEZIONI PUBBLICHE" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="musicista_minutiTotaliBox" layoutX="468.0" layoutY="253.0" prefHeight="46.0" prefWidth="224.0" promptText="Seleziona il musicista" />
+      <Button fx:id="cercaMinutiTotaliButton" layoutX="700.0" layoutY="251.0" mnemonicParsing="false" onAction="#cercaMinutiTotaliAction" prefHeight="50.0" prefWidth="50.0" styleClass="button_style2">
+         <graphic>
+            <SVGPath content="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" fill="WHITE" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="minutiTotaliLabel" alignment="CENTER" layoutX="476.0" layoutY="301.0" prefHeight="63.0" prefWidth="261.0" text="[Minuto]" textFill="WHITE" visible="false">
+         <font>
+            <Font size="50.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="117.0" layoutY="417.0" prefHeight="52.0" prefWidth="255.0" text="NUMERO DI COLLEZIONI DI CIASCUN COLLEZIONISTA" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="collezionistaBox" layoutX="102.0" layoutY="480.0" prefHeight="46.0" prefWidth="224.0" promptText="Seleziona il collezionista" />
+      <Button fx:id="cercaNumeroCollezioniButton" layoutX="334.0" layoutY="478.0" mnemonicParsing="false" onAction="#cercaNumeroCollezioniAction" prefHeight="50.0" prefWidth="50.0" styleClass="button_style2">
+         <graphic>
+            <SVGPath content="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" fill="WHITE" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="numeroCollezioniLabel" alignment="CENTER" layoutX="110.0" layoutY="542.0" prefHeight="63.0" prefWidth="261.0" text="[Numero]" textFill="WHITE" visible="false">
+         <font>
+            <Font size="50.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" layoutX="482.0" layoutY="417.0" prefHeight="52.0" prefWidth="255.0" text="NUMERO DI DISCHI PER GENERE" textAlignment="CENTER" textFill="WHITE" wrapText="true">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="genereBox" layoutX="467.0" layoutY="479.0" prefHeight="46.0" prefWidth="224.0" promptText="Seleziona il genere" />
+      <Button fx:id="cercaNumeroDischiButton" layoutX="699.0" layoutY="477.0" mnemonicParsing="false" onAction="#cercaNumeroDischiAction" prefHeight="50.0" prefWidth="50.0" styleClass="button_style2">
+         <graphic>
+            <SVGPath content="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" fill="WHITE" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Label fx:id="numeroDischiLabel" alignment="CENTER" layoutX="475.0" layoutY="542.0" prefHeight="63.0" prefWidth="261.0" text="[Numero]" textFill="WHITE" visible="false">
+         <font>
+            <Font size="50.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

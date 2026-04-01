@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.BenvenutoController">
+   <children>
+      <ImageView fitHeight="633.0" fitWidth="848.0" layoutX="-24.0" layoutY="-16.0" pickOnBounds="true">
+         <image>
+            <Image url="@../immagini/sfondo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="309.0" fitWidth="321.0" layoutX="246.0" layoutY="89.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../immagini/logo.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="accediButton" layoutX="183.0" layoutY="442.0" mnemonicParsing="false" onAction="#accediAction" prefHeight="60.0" prefWidth="200.0" styleClass="button_style1" stylesheets="@styles.css" text="Accedi">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <Button fx:id="registratiButton" layoutX="419.0" layoutY="442.0" mnemonicParsing="false" onAction="#registratiAction" prefHeight="60.0" prefWidth="200.0" styleClass="button_style2" stylesheets="@styles.css" text="Registrati">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.CollezionistiController">
+   <children>
+      <ImageView fitHeight="665.0" fitWidth="850.0" pickOnBounds="true">
+         <image>
+            <Image url="@../immagini/collezionisti.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="nuovoCollezionistaButton" layoutX="602.0" layoutY="19.0" mnemonicParsing="false" onAction="#nuovoCollezionistaAction" prefHeight="40.0" prefWidth="233.0" styleClass="button_style3" text="  Nuovo collezionista">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+         <graphic>
+            <SVGPath content="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+      </Button>
+      <Label layoutX="14.0" layoutY="89.0" prefHeight="60.0" prefWidth="823.0" text="Gestisci collezionisti" textFill="WHITE">
+         <font>
+            <Font size="48.0" />
+         </font></Label>
+      <TableView fx:id="tabellaCollezionisti" layoutX="14.0" layoutY="169.0" prefHeight="484.0" prefWidth="823.0">
+        <columns>
+          <TableColumn fx:id="immagineTableColumn" prefWidth="75.0" />
+          <TableColumn fx:id="nicknameTableColumn" prefWidth="370.0" text="Nickname" />
+            <TableColumn fx:id="emailTableColumn" prefWidth="370.0" text="Indirizzo e-mail" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

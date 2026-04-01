@@ -1,0 +1,81 @@
+/* Font di terze parti. */
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@500&display=swap');
+
+
+
+
+/* VBox. */
+.vbox {
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+
+    -fx-spacing: 8;
+    -fx-alignment: top-center;
+
+    -fx-padding: 10;
+    padding: 10;
+}
+
+
+
+
+/* Pulsanti della VBox. */
+.button {
+    -fx-font-family: 'Lexend', sans-serif;
+    -fx-font-size: 16;
+    font-family: 'Lexend', sans-serif;
+    font-size: 16;
+
+    -fx-background-color: transparent;
+    background-color: transparent;
+
+    -fx-background-radius: 50;
+
+    -fx-text-fill: #000000;
+    -fx-pref-height: 55px;
+    -fx-pref-width: 230px;
+    -fx-alignment: center-left;
+    
+    -fx-padding: 10;
+    padding: 10;
+}
+
+.button:hover {
+    -fx-background-color: #e5e5e5;
+    background-color: #e5e5e5;
+
+    -fx-cursor: hand;
+    cursor: hand;
+}
+
+
+
+
+/* Label della VBox. */
+.label {
+    -fx-font-family: 'Lexend', sans-serif;
+    font-family: 'Lexend', sans-serif;
+    -fx-font-size: 26;
+    font-size: 26;
+    -fx-font-weight: 700; /* Consente di realizzare il grassetto. */
+    font-weight: 700;
+
+    -fx-padding: 20;
+    padding: 20;
+}
+
+
+
+
+/* AnchorPane. */
+.anchorpane {
+    -fx-background-color: #ffffff;
+    background-color: #ffffff;
+}
+
+.tipoUtente {
+    -fx-font-family: 'Lexend', sans-serif;
+    font-family: 'Lexend', sans-serif;
+    -fx-font-size: 14;
+    font-size: 14;
+}

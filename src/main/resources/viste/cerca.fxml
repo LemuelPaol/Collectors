@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.SVGPath?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.CercaController">
+   <children>
+      <ImageView fitHeight="665.0" fitWidth="850.0" pickOnBounds="true">
+         <image>
+            <Image url="@../immagini/cerca.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="14.0" layoutY="105.0" prefHeight="60.0" prefWidth="823.0" text="Cerca" textFill="WHITE">
+         <font>
+            <Font size="48.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="pubblicheBox" layoutX="502.0" layoutY="171.0" mnemonicParsing="false" text="Collezioni pubbliche" />
+      <TextField fx:id="nomeArteField" layoutX="82.0" layoutY="171.0" prefHeight="46.0" prefWidth="400.0" promptText="Inserisci nome d'arte" />
+      <TextField fx:id="titoloField" layoutX="82.0" layoutY="221.0" prefHeight="46.0" prefWidth="400.0" promptText="Inserisci titolo del disco" />
+      <CheckBox fx:id="privateBox" layoutX="502.0" layoutY="211.0" mnemonicParsing="false" text="Collezioni private" />
+      <CheckBox fx:id="condiviseBox" layoutX="502.0" layoutY="249.0" mnemonicParsing="false" text="Collezioni condivise con me" />
+      <Button fx:id="cercaButton" layoutX="707.0" layoutY="187.0" mnemonicParsing="false" onAction="#cercaAction" prefHeight="60.0" prefWidth="60.0" styleClass="button_style2">
+         <graphic>
+            <SVGPath content="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0" scaleX="2.0" scaleY="2.0" />
+         </graphic>
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor>
+      </Button>
+      <TableView fx:id="tabellaDischi" layoutX="11.0" layoutY="286.0" prefHeight="361.0" prefWidth="823.0">
+         <columns>
+            <TableColumn fx:id="immagineTableColumn" prefWidth="75.0" />
+            <TableColumn fx:id="titoloTableColumn" prefWidth="380.0" text="Titolo" />
+            <TableColumn fx:id="musicistaTableColumn" prefWidth="160.0" text="Musicista" />
+            <TableColumn fx:id="formatoTableColumn" prefWidth="100.0" text="Formato" />
+            <TableColumn fx:id="annoTableColumn" prefWidth="100.0" text="Anno" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>

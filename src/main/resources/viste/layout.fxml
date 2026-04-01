@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.SVGPath?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1136.0" style="-fx-background-color: ffffff;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.LayoutController">
+   <left>
+      <BorderPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <left>
+            <VBox fx:id="menuBar" prefHeight="700.0" prefWidth="257.0" styleClass="vbox" stylesheets="@menuBar.css" BorderPane.alignment="CENTER" />
+         </left>
+         <bottom>
+            <AnchorPane prefHeight="195.0" prefWidth="257.0" styleClass="anchorpane" stylesheets="@menuBar.css" BorderPane.alignment="CENTER">
+               <children>
+                  <Label fx:id="tipoPersona" layoutX="34.0" layoutY="126.0" prefHeight="29.0" prefWidth="172.0" styleClass="tipoUtente" stylesheets="@menuBar.css" text="tipoPersona" />
+                  <SVGPath content="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" layoutX="22.0" layoutY="147.0" scaleX="2.0" scaleY="2.0" />
+                  <SVGPath fx:id="uscita" content="M12 1a1 1 0 0 1 1 1v13h1.5a.5.5 0 0 1 0 1h-13a.5.5 0 0 1 0-1H3V2a1 1 0 0 1 1-1zm-2 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2" layoutX="221.0" layoutY="147.0" onMouseClicked="#uscitaAction" scaleX="2.0" scaleY="2.0">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </SVGPath>
+               </children>
+            </AnchorPane>
+         </bottom>
+         <top>
+            <ImageView fitHeight="60.0" fitWidth="60.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER_LEFT">
+               <BorderPane.margin>
+                  <Insets bottom="20.0" left="20.0" top="30.0" />
+               </BorderPane.margin>
+               <image>
+                  <Image url="@../immagini/logo.png" />
+               </image>
+            </ImageView>
+         </top>
+      </BorderPane>
+   </left>
+</BorderPane>

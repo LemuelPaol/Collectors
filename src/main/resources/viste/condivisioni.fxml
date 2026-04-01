@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="665.0" prefWidth="850.0" style="-fx-background-color: ffffff;" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.ifantastici2.collectors.controller.CondivisioniController">
+   <children>
+      <ImageView fitHeight="665.0" fitWidth="850.0" pickOnBounds="true">
+         <image>
+            <Image url="@../immagini/collezioni.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="14.0" layoutY="89.0" prefHeight="60.0" prefWidth="823.0" text="Condivise con te" textFill="WHITE">
+         <font>
+            <Font size="48.0" />
+         </font></Label>
+      <TableView fx:id="tabellaCollezioni" layoutX="14.0" layoutY="169.0" prefHeight="484.0" prefWidth="823.0">
+        <columns>
+          <TableColumn fx:id="immagineTableColumn" prefWidth="75.0" />
+          <TableColumn fx:id="nomeTableColumn" prefWidth="560.0" text="Nome collezione" />
+            <TableColumn fx:id="visibilitaTableColumn" prefWidth="180.0" text="Visibilità" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
